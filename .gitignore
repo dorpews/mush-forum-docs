@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.jar
+*.class
+cookies.txt
+cookie.txt
+session.json
+*.session
+.env
+research/responses/
